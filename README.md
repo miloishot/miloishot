@@ -47,40 +47,48 @@ Most of it is private. Everything below is what made sense to open up.
 
 ## Selected private builds
 
-Public summaries only. Source code, customer data, credentials, and deployment details stay private.
+These are private projects, but the work behind them does not have to be invisible. The cards below explain the problem, the interesting engineering, and the current shape of each build. Source code, customer data, credentials, private URLs, and production configuration stay private.
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>Invoco POS</h3>
-      <p>A landlord-first, multi-tenant POS and payments platform for food courts. One operating view across stalls, with billing and ERP workflows built into the product.</p>
+      <p><strong>Problem</strong><br>A food-court operator needs one operating view across many stalls instead of a separate POS, payment, and back-office workflow for every tenant.</p>
+      <p><strong>Build</strong><br>Landlord-first multi-tenancy with tenant-scoped access, stall operations, billing, payment flows, menu and inventory workflows, and ERP-facing exports. The product keeps the money path and the operating data in the same system.</p>
+      <p><strong>Engineering</strong><br>React and TypeScript on the client, Postgres with row-level security, Supabase edge functions, background workers, and self-hosted deployment paths. The difficult part is keeping permissions, money movement, and offline-prone operations consistent across tenants.</p>
       <p><code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Postgres</code> &nbsp;<code>Deno</code></p>
-      <p><em>Private product build · Singapore / Malaysia</em></p>
+      <p><em>Private product build - Singapore / Malaysia - active</em></p>
     </td>
     <td width="50%" valign="top">
       <h3>Date Planner</h3>
-      <p>A Singapore date-planning PWA that turns a rough idea into a route with anchors, MRT and walking legs, rain swaps, budget, a shared live plan, and outfit suggestions.</p>
+      <p><strong>Problem</strong><br>A simple date idea still leaves someone doing the research, routing, budgeting, and last-minute weather checks.</p>
+      <p><strong>Build</strong><br>A Singapore date-planning PWA that turns a rough idea into a usable plan with activity anchors, MRT and walking legs, rain swaps, budget tracking, a shared live plan, and outfit suggestions.</p>
+      <p><strong>Engineering</strong><br>Geospatial search and route composition sit behind a mobile-first planning flow. The interesting constraint is making a plan feel human and flexible while keeping the route, budget, and shared edits deterministic enough to resume later.</p>
       <p><code>Next.js</code> &nbsp;<code>PostGIS</code> &nbsp;<code>Drizzle</code> &nbsp;<code>Playwright</code></p>
-      <p><em>Private product build · route planning</em></p>
+      <p><em>Private product build - route planning - prototype</em></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>JVM Class Tracer</h3>
-      <p>A Java agent for answering the hard runtime questions. It records class definitions, code sources, socket and URL activity, and native-library loads from a running JVM.</p>
+      <p><strong>Problem</strong><br>When a JVM behaves strangely, useful evidence is often spread across class loading, network activity, and native-library resolution.</p>
+      <p><strong>Build</strong><br>A Java agent that records class definitions, code sources, socket and URL activity, and native-library loads from a running JVM. The output is shaped for incident timelines and dependency investigations.</p>
+      <p><strong>Engineering</strong><br>Low-overhead instrumentation, stable event shapes, and runtime-safe logging matter more than a polished dashboard. The tool attaches to an existing process and leaves a useful trail without changing application behavior.</p>
       <p><code>Java</code> &nbsp;<code>JVM instrumentation</code> &nbsp;<code>Observability</code></p>
-      <p><em>Private systems tool · runtime forensics</em></p>
+      <p><em>Private systems tool - runtime forensics - internal utility</em></p>
     </td>
     <td width="50%" valign="top">
       <h3>Food Snap</h3>
-      <p>An iPhone Shortcut workflow that turns a food photo into an editable Gemini estimate, then sends the confirmed meal to a self-hosted nutrition diary.</p>
+      <p><strong>Problem</strong><br>Food logging fails when capture takes longer than eating. A photo should be a starting point, not a second data-entry job.</p>
+      <p><strong>Build</strong><br>An iPhone Shortcut workflow turns a food photo into an editable Gemini estimate, asks for confirmation, and sends the accepted meal to a self-hosted nutrition diary.</p>
+      <p><strong>Engineering</strong><br>The workflow keeps the model in an assistive role. Human confirmation is the boundary before persistence, while the Python and Docker pieces keep the diary service portable and replaceable.</p>
       <p><code>Python</code> &nbsp;<code>Gemini</code> &nbsp;<code>iPhone Shortcuts</code> &nbsp;<code>Docker</code></p>
-      <p><em>Private utility · photo to diary</em></p>
+      <p><em>Private utility - photo to diary - personal workflow</em></p>
     </td>
   </tr>
 </table>
 
-More private work includes an ERP read-only bridge, a multi-model document extraction pipeline, and a facility booking system. Happy to give a walkthrough without sharing the code.
+More private work includes an ERP read-only bridge, a multi-model document extraction pipeline, and a facility booking system. I can give a walkthrough, architecture sketch, or product demo without sharing the code.
 
 ---
 
