@@ -55,8 +55,8 @@ Most of it is private. Everything below is what made sense to open up.
 
 <a href="https://github.com/miloishot?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-    <img src="./assets/activity-light.svg" width="100%" alt="Public GitHub activity and top languages">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miloishot/miloishot/output/activity-dark.svg">
+    <img src="https://raw.githubusercontent.com/miloishot/miloishot/output/activity-light.svg" width="100%" alt="Public GitHub activity and top languages">
   </picture>
 </a>
 

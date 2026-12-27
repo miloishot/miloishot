@@ -1,3 +1,6 @@
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
 const owner = process.env.GITHUB_REPOSITORY_OWNER || "miloishot";
 const token = process.env.GITHUB_TOKEN;
 const apiRoot = "https://api.github.com";
@@ -148,10 +151,12 @@ const light = renderCard({
   languages: topLanguages,
 });
 
-await import("node:fs/promises").then(async ({ mkdir, writeFile }) => {
-  await mkdir(new URL("../assets", import.meta.url), { recursive: true });
-  await writeFile(new URL("../assets/activity-dark.svg", import.meta.url), dark);
-  await writeFile(new URL("../assets/activity-light.svg", import.meta.url), light);
-});
+const outputDir = path.resolve(
+  process.env.PROFILE_OUTPUT_DIR || fileURLToPath(new URL("../assets", import.meta.url)),
+);
+const { mkdir, writeFile } = await import("node:fs/promises");
+await mkdir(outputDir, { recursive: true });
+await writeFile(path.join(outputDir, "activity-dark.svg"), dark);
+await writeFile(path.join(outputDir, "activity-light.svg"), light);
 
 console.log(JSON.stringify({ owner, generatedAt, year, repositories: ownedRepositories.length, stars, commits, pullRequests, languages: topLanguages }));
