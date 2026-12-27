@@ -34,8 +34,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
-          PROFILE_OUTPUT_DIR: ${{ github.workspace }}/dist
+          PROFILE_OUTPUT_DIR: ${{ runner.temp }}/profile-cards
         run: node scripts/generate-profile-stats.mjs
+
+      - name: Add activity cards to output bundle
+        shell: bash
+        run: cp "$RUNNER_TEMP/profile-cards/activity-"*.svg dist/
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v4
