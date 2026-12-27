@@ -45,6 +45,45 @@ Most of it is private. Everything below is what made sense to open up.
 
 ---
 
+## Selected private builds
+
+Public summaries only. Source code, customer data, credentials, and deployment details stay private.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Invoco POS</h3>
+      <p>A landlord-first, multi-tenant POS and payments platform for food courts. One operating view across stalls, with billing and ERP workflows built into the product.</p>
+      <p><code>React</code> &nbsp;<code>TypeScript</code> &nbsp;<code>Postgres</code> &nbsp;<code>Deno</code></p>
+      <p><em>Private product build · Singapore / Malaysia</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Date Planner</h3>
+      <p>A Singapore date-planning PWA that turns a rough idea into a route with anchors, MRT and walking legs, rain swaps, budget, a shared live plan, and outfit suggestions.</p>
+      <p><code>Next.js</code> &nbsp;<code>PostGIS</code> &nbsp;<code>Drizzle</code> &nbsp;<code>Playwright</code></p>
+      <p><em>Private product build · route planning</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>JVM Class Tracer</h3>
+      <p>A Java agent for answering the hard runtime questions. It records class definitions, code sources, socket and URL activity, and native-library loads from a running JVM.</p>
+      <p><code>Java</code> &nbsp;<code>JVM instrumentation</code> &nbsp;<code>Observability</code></p>
+      <p><em>Private systems tool · runtime forensics</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Food Snap</h3>
+      <p>An iPhone Shortcut workflow that turns a food photo into an editable Gemini estimate, then sends the confirmed meal to a self-hosted nutrition diary.</p>
+      <p><code>Python</code> &nbsp;<code>Gemini</code> &nbsp;<code>iPhone Shortcuts</code> &nbsp;<code>Docker</code></p>
+      <p><em>Private utility · photo to diary</em></p>
+    </td>
+  </tr>
+</table>
+
+More private work includes an ERP read-only bridge, a multi-model document extraction pipeline, and a facility booking system. Happy to give a walkthrough without sharing the code.
+
+---
+
 ## Stack
 
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,postgres,supabase,electron,python,git&theme=dark" alt="TypeScript, Next.js, React, Tailwind, Node, Postgres, Supabase, Electron, Python, Git">
