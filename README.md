@@ -60,7 +60,7 @@ Most of it is private. Everything below is what made sense to open up.
   </picture>
 </a>
 
-The activity panel counts authored public commits and pull requests for the current calendar year. The language breakdown uses owned repositories. Regenerate the cards with `node scripts/generate-profile-stats.mjs`.
+The activity panel counts authored public commits and pull requests for the current calendar year. The language breakdown uses owned repositories and refreshes once a day. Regenerate the cards locally with `node scripts/generate-profile-stats.mjs`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miloishot/miloishot/output/snake-dark.svg">
