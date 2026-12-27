@@ -18,6 +18,9 @@ jobs:
       contents: write
 
     steps:
+      - name: Check out profile
+        uses: actions/checkout@v4
+
       - name: Render the snake
         uses: Platane/snk@v3
         id: snake
@@ -26,6 +29,13 @@ jobs:
           outputs: |
             dist/snake-dark.svg?color_snake=%23ffffff&color_dots=%230d0d0d,%23252525,%23484848,%238a8a8a,%23ededed
             dist/snake-light.svg?color_snake=%23000000&color_dots=%23fafafa,%23e4e4e4,%23b4b4b4,%236e6e6e,%23171717
+
+      - name: Generate activity cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          PROFILE_OUTPUT_DIR: ${{ github.workspace }}/dist
+        run: node scripts/generate-profile-stats.mjs
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v4
