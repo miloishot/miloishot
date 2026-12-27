@@ -53,16 +53,14 @@ Most of it is private. Everything below is what made sense to open up.
 
 ## Activity
 
-<p>
+<a href="https://github.com/miloishot?tab=overview">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=miloishot&show_icons=true&include_all_commits=true&hide_title=true&hide=issues&bg_color=000000&title_color=FFFFFF&text_color=A1A1A1&icon_color=FFFFFF&border_color=2A2A2A&border_radius=8">
-    <img src="https://github-readme-stats.vercel.app/api?username=miloishot&show_icons=true&include_all_commits=true&hide_title=true&hide=issues&bg_color=FFFFFF&title_color=000000&text_color=666666&icon_color=000000&border_color=EAEAEA&border_radius=8" alt="GitHub stats" height="150">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
+    <img src="./assets/activity-light.svg" width="100%" alt="Public GitHub activity and top languages">
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=miloishot&layout=compact&hide_title=true&langs_count=6&bg_color=000000&title_color=FFFFFF&text_color=A1A1A1&border_color=2A2A2A&border_radius=8">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=miloishot&layout=compact&hide_title=true&langs_count=6&bg_color=FFFFFF&title_color=000000&text_color=666666&border_color=EAEAEA&border_radius=8" alt="Top languages" height="150">
-  </picture>
-</p>
+</a>
+
+The activity panel counts authored public commits and pull requests for the current calendar year. The language breakdown uses owned repositories. Regenerate the cards with `node scripts/generate-profile-stats.mjs`.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miloishot/miloishot/output/snake-dark.svg">
